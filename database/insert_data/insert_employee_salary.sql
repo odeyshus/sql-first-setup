@@ -32,7 +32,7 @@ VALUES
 (15, 'Mona-Lisa', 'Saperstein', 'Entrepreneur', 30000, NULL),
 (16, 'Orin', 'Redacted', 'Musician', 15000, NULL),
 (17, 'Shauna', 'Malwae-Tweep', 'Reporter', 52000, NULL),
-(18, 'Ethel', 'Beavers', 70, 'Female', '1953-12-03'),
+(18, 'Ethel', 'Beavers', NULL, 10000, NULL),
 (19, 'Dennis', 'Feinstein', 'Businessman', 120000, NULL),
 (20, 'Jennifer', 'Barkley', 'Political Consultant', 95000, NULL),
 (21, 'Sam', 'Smith', 'Parks Director', 65000, 1),
