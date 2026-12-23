@@ -7,7 +7,7 @@
 ---
 
 ### **1. Overview**
-This report analyzes the **employee_demographics** table, which includes employee ID, first name, last name, age, gender, and birth date. The goal is to provide actionable insights into the workforce demographics.
+This report looks at the **employee_demographics** table (employee ID, first name, last name, age, gender and birth date) and what it shows about the workforce.
 
 ---
 
@@ -32,7 +32,7 @@ Employees are distributed across the following age groups:
 - **60+**: 2 employees (6.7%).
 
 #### **2.3. Employees Born After 1990**
-- There are **10 employees** born after 1990, representing **33.3%** of the workforce. These employees are relatively younger and may represent the newer generation of workers.
+- There are **10 employees** born after 1990, representing **33.3%** of the workforce.
 
 #### **2.4. Employees with Unique Last Names**
 - **7 employees** have unique last names (i.e., no other employee shares their last name). These employees include:
@@ -69,10 +69,10 @@ Employees are distributed across the following age groups:
 ### **3. Detailed Findings**
 
 #### **3.1. Employees Older Than 30**
-- There are **22 employees** older than 30, representing **73.3%** of the workforce. This indicates that the majority of employees are in their mid-career or later stages.
+- There are **22 employees** older than 30, representing **73.3%** of the workforce. Most employees are mid-career or later.
 
 #### **3.2. Employees Born in the Current Month**
-- No employees have a birth date in the current month. This suggests that no birthdays are occurring this month.
+- No employee has a birthday in the current month.
 
 #### **3.3. Top 5 Most Common Last Names**
 - The most common last names are:
@@ -113,19 +113,19 @@ Employees are distributed across the following age groups:
 - The gender distribution is skewed towards males (60%). Consider initiatives to promote gender diversity in hiring.
 
 #### **4.2. Age Distribution**
-- With a significant portion of employees in the 30-39 age group, focus on career development programs to retain mid-career employees.
+- A third of employees are 30 to 39, so focus career development programs on keeping them.
 - For older employees (50+), consider succession planning and knowledge transfer programs.
 
 #### **4.3. Employee Engagement**
 - Since no employees have birthdays this month, plan other engagement activities (e.g., team-building events) to boost morale.
 
 #### **4.4. Unique Last Names**
-- Employees with unique last names may feel a stronger sense of individuality. Leverage this in personalized recognition programs.
+- Employees with unique last names may feel a stronger sense of individuality, which personalized recognition programs could build on.
 
 ---
 
 ### **5. Conclusion**
-The analysis provides a comprehensive overview of the employee demographics in the Parks and Recreation department. Key findings include a gender imbalance, a predominantly mid-career workforce, and a significant number of employees born after 1990. These insights can inform HR strategies, workforce planning, and employee engagement initiatives.
+The main findings are a gender imbalance (60% male), a mostly mid-career workforce, and a third of employees born after 1990. HR can use them for hiring, workforce planning and engagement.
 
 ---
 

@@ -86,7 +86,7 @@ There are **10 employees** not assigned to any department:
 - Jennifer Barkley ($95,000)
 - Ivy Ingram ($20,000)
 
-**Insight**: These employees represent a significant portion of the workforce (33.3%) and have a combined salary expenditure of **$958,000**.
+**Insight**: These employees are a third of the workforce (33.3%), and their salaries add up to **$958,000**.
 
 ---
 

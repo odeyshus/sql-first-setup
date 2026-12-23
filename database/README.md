@@ -1,99 +1,75 @@
-# **Parks and Recreation Database Setup**  
+# Parks and Recreation database setup
 
-## **Overview**  
-This section contains SQL scripts for setting up the **Parks and Recreation** database, including creating tables and inserting data related to employee demographics, salaries, and departments.  
-
-## **Database Structure**  
+These scripts create the Parks and Recreation database, its three tables (employee demographics, employee salary and parks departments) and their data.
 
 ```
 database/
 │
-├── create_database.sql         
-├── create_tables/               
+├── create_database.sql
+├── create_tables/
 │   ├── create_parks_departments.sql
 │   ├── create_employee_demographics.sql
 │   ├── create_employee_salary.sql
 │
-├── insert_data/                
+├── insert_data/
 │   ├── insert_parks_departments.sql
 │   ├── insert_employee_demographics.sql
 │   ├── insert_employee_salary.sql
 │
-└── README.md             
+└── README.md
 ```
 
----
+## Before you start
 
-## **Setup Instructions**  
+You need MySQL installed and an account that can create databases and tables. You can run the scripts from MySQL Workbench or the command line.
 
-Follow these steps to set up the **Parks and Recreation** database:  
+## Setup
 
-### **1️⃣ Create the Database**  
-Run the following command to create the **Parks and Recreation** database:  
+### 1. Create the database
+
 ```sql
 source database/create_database.sql;
 ```
 
----
+### 2. Create the tables, in this order
 
-### **2️⃣ Create Tables**  
-Execute the scripts below to create the required tables **in the correct order**:  
-
-1. **Parks Departments Table**  
+1. Parks departments
    ```sql
    source database/create_tables/create_parks_departments.sql;
    ```
 
-2. **Employee Demographics Table**  
+2. Employee demographics
    ```sql
    source database/create_tables/create_employee_demographics.sql;
    ```
 
-3. **Employee Salary Table**  
+3. Employee salary
    ```sql
    source database/create_tables/create_employee_salary.sql;
    ```
 
----
+### 3. Insert the data, in the same order
 
-### **3️⃣ Insert Data**  
-After creating the tables, populate them by running these scripts **in the correct order**:  
-
-1. **Insert Parks Departments Data**  
+1. Parks departments
    ```sql
    source database/insert_data/insert_parks_departments.sql;
    ```
 
-2. **Insert Employee Demographics Data**  
+2. Employee demographics
    ```sql
    source database/insert_data/insert_employee_demographics.sql;
    ```
 
-3. **Insert Employee Salary Data**  
+3. Employee salary
    ```sql
    source database/insert_data/insert_employee_salary.sql;
    ```
 
----
+## If something fails
 
-## **Usage Tips**  
+- Check the SQL syntax and that you are still connected to the database.
+- If an insert fails, check that the script in `insert_data` matches the table it fills.
 
-- **Order of Execution**: Execute the scripts in the specified order to maintain data integrity.  
-  1. Create the database.  
-  2. Create the tables in the order: `parks_departments`, `employee_demographics`, `employee_salary`.  
-  3. Insert the data in the order: `parks_departments`, `employee_demographics`, `employee_salary`.  
+## Next
 
-- **Tools**: You can use **MySQL Workbench** or the **command line** to execute the scripts.  
-
-- **Prerequisites**:  
-  ✅ Ensure **MySQL** is installed and properly configured before running the scripts.  
-  ✅ Verify that you have the necessary permissions to create databases and tables.  
-
-- **Troubleshooting**:  
-  - If you encounter errors, double-check the SQL syntax and ensure the database connection is active.  
-  - If data insertion fails, verify that the SQL scripts in the `insert_data` folder are correctly formatted and match the table schemas.  
-
----
-
-## **Next Steps**  
-Once the database is set up, you can explore the **analytical insights** and **SQL queries** located in the `sql_queries_and_analytical_insights` folder to analyze the data.  
+The queries and reports are in the `sql_queries_and_analytical_insights` folder.

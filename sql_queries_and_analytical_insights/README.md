@@ -1,13 +1,6 @@
-# **SQL Queries and Analytical Insights Guide**
+# SQL queries and analytical insights
 
-## **Overview**  
-The `sql_queries_and_analytical_insights` folder contains SQL queries and analytical insights for the **Parks and Recreation** database. These queries and insights are organized by topic, focusing on **employee demographics**, **employee salaries**, and **parks departments**.  
-
-This guide will help you navigate the folder, understand the structure, and use the provided SQL queries and insights effectively.
-
----
-
-## **Project Structure**  
+The queries and reports for the Parks and Recreation database, one folder per table.
 
 ```
 sql_queries_and_analytical_insights/
@@ -23,78 +16,22 @@ sql_queries_and_analytical_insights/
 └── README.md
 ```
 
----
+## What is in each folder
 
-## **Folder Breakdown**  
+- `employee_demography`: queries that filter and group employees by age, gender, birth date and name, and a report on the results.
+- `employee_salary`: queries on salary ranges, averages and spending per department, and a report on the results.
+- `parks_departments`: queries on staff numbers, salaries and gender in each department, and a report on the results.
 
-### **1️⃣ Employee Demography**  
-- **`demography_queries.sql`**: Contains SQL queries related to employee demographics, such as filtering, grouping, and analyzing employee data.  
-- **`analytical_insights.md`**: Provides insights and explanations derived from the queries, such as trends in employee demographics or key statistics.  
+## How to use it
 
-### **2️⃣ Employee Salary**  
-- **`salary_queries.sql`**: Contains SQL queries related to employee salaries, such as calculating averages, identifying outliers, or comparing salary ranges.  
-- **`analytical_insights.md`**: Provides insights and explanations derived from the queries, such as salary distribution or department-wise salary trends.  
+1. Set up the database first, using the scripts in the `database` folder.
+2. Open the `.sql` file for the topic you want and run the queries in MySQL Workbench or the command line.
+3. Read that folder's `analytical_insights.md` for what the queries found.
 
-### **3️⃣ Parks Departments**  
-- **`departments_queries.sql`**: Contains SQL queries related to parks departments, such as department performance, resource allocation, or employee distribution.  
-- **`analytical_insights.md`**: Provides insights and explanations derived from the queries, such as department efficiency or key metrics.  
+You can change the queries for your own questions, and add your own findings to the reports.
 
----
+## Other folders
 
-## **How to Use**  
-
-### **1️⃣ Running SQL Queries**  
-1. Open the `demography_queries.sql`, `salary_queries.sql`, or `departments_queries.sql` file for the topic you're interested in.  
-2. Copy the queries and execute them in your MySQL environment (e.g., MySQL Workbench or command line).  
-3. Review the results to analyze the data.  
-
-### **2️⃣ Reading Analytical Insights**  
-1. Open the `analytical_insights.md` file for the topic you're interested in.  
-2. Read the insights to understand the key findings and trends derived from the SQL queries.  
-3. Use these insights to inform decision-making or further analysis.  
-
----
-
-## **Example Queries and Insights**  
-
-### **Employee Demography**  
-- **Query**: Find the average age of employees by department.  
-  ```sql
-  SELECT department, AVG(age) AS average_age
-  FROM employee_demographics
-  GROUP BY department;
-  ```  
-- **Insight**: The marketing department has the youngest average age, while the finance department has the oldest.  
-
-### **Employee Salary**  
-- **Query**: Identify employees earning above the average salary.  
-  ```sql
-  SELECT employee_id, first_name, last_name, salary
-  FROM employee_salary
-  WHERE salary > (SELECT AVG(salary) FROM employee_salary);
-  ```  
-- **Insight**: 30% of employees earn above the average salary, with most belonging to the engineering department.  
-
-### **Parks Departments**  
-- **Query**: Count the number of employees in each department.  
-  ```sql
-  SELECT department, COUNT(employee_id) AS employee_count
-  FROM parks_departments
-  GROUP BY department;
-  ```  
-- **Insight**: The parks maintenance department has the highest number of employees, reflecting its operational scale.  
-
----
-
-## **Best Practices**  
-
-- **Modify Queries**: Feel free to modify the queries to suit your specific analysis needs.  
-- **Combine Insights**: Use insights from multiple topics (e.g., demographics and salaries) to gain a holistic understanding of the data.  
-- **Document Findings**: Add your own insights or observations to the `analytical_insights.md` files for future reference.  
-
----
-
-## **Next Steps**  
-- Explore the `csv_files` folder for exported raw data used in the database.  
-- Refer to the `database` folder for scripts to set up and populate the database.  
-- Use the `media` folder for visual representations of the database tables.  
+- `csv_files`: the raw data as CSV.
+- `database`: the scripts that build and load the database.
+- `media`: GIFs of each table.

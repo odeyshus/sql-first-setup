@@ -1,39 +1,28 @@
-# **Parks and Recreation Database Project**
+# Parks and Recreation Database Project
 
-This project is designed to create and manage a database for a Parks and Recreation department. It includes SQL scripts for database creation, table creation, data insertion, and analytical reports.
+A MySQL database for a made-up Parks and Recreation department, with scripts to build it, load the data and run reports on it.
 
----
+## The tables
 
-## Visual Representation of Database Tables
-
-Below are the embedded images from the `media` folder that demonstrate a visual representation of the database tables:
-
-### Employee Demographics Table
+### Employee demographics
 ![Employee Demographics Table](media/table_view/employee_demographics.gif)
 
-### Employee Salary Table
+### Employee salary
 ![Employee Salary Table](media/table_view/employee_salary.gif)
 
-### Parks Departments Table
+### Parks departments
 ![Parks Departments Table](media/table_view/parks_departments.gif)
 
----
+## Contents
 
-## Table of Contents
-
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-- [Database Setup](#database-setup)
-- [Data Insertion](#data-insertion)
-- [Analytical Insights](#analytical-insights)
+- [Project structure](#project-structure)
+- [Getting started](#getting-started)
+- [Database setup](#database-setup)
+- [Analytical insights](#analytical-insights)
 - [Media](#media)
 - [License](#license)
 
----
-
-## Project Structure
-
-The project is organized as follows:
+## Project structure
 
 ```
 C:.
@@ -80,89 +69,68 @@ C:.
             departments_queries.sql
 ```
 
----
+## Getting started
 
-## Getting Started
-
-To get started with this project, clone the repository to your local machine:
+Clone the repository:
 
 ```bash
-git clone <https://github.com/ewache04/Parks_and_Rec_Create_db>
+git clone https://github.com/odeyshus/sql-first-setup.git
 ```
 
----
+## Database setup
 
-## Database Setup
+Run the scripts in this order.
 
-The database must be created, tables created, and data inserted in the **correct order** to ensure proper functionality. Follow these steps:
-
-### **1️⃣ Create the Database**
-Run the following command to create the **Parks and Recreation** database:
+### 1. Create the database
 
 ```sql
 source database/create_database.sql;
 ```
 
----
+### 2. Create the tables
 
-### **2️⃣ Create Tables**
-Execute the scripts below to create the required tables **in the following order**:
-
-1. **Create `parks_departments` Table**:
+1. `parks_departments`:
    ```sql
    source database/create_tables/create_parks_departments.sql;
    ```
 
-2. **Create `employee_demographics` Table**:
+2. `employee_demographics`:
    ```sql
    source database/create_tables/create_employee_demographics.sql;
    ```
 
-3. **Create `employee_salary` Table**:
+3. `employee_salary`:
    ```sql
    source database/create_tables/create_employee_salary.sql;
    ```
 
----
+### 3. Insert the data
 
-### **3️⃣ Insert Data**
-After creating the tables, populate them by running the following scripts **in the correct order**:
+Load the tables in the same order:
 
-1. **Insert Data into `parks_departments` Table**:
+1. `parks_departments`:
    ```sql
    source database/insert_data/insert_parks_departments.sql;
    ```
 
-2. **Insert Data into `employee_demographics` Table**:
+2. `employee_demographics`:
    ```sql
    source database/insert_data/insert_employee_demographics.sql;
    ```
 
-3. **Insert Data into `employee_salary` Table**:
+3. `employee_salary`:
    ```sql
    source database/insert_data/insert_employee_salary.sql;
    ```
 
----
+## Analytical insights
 
-## Analytical Insights
-
-The `sql_queries_and_analytical_insights` folder contains SQL queries and analytical insights for each table:
-
-- **Employee Demography**: Insights and queries related to employee demographics.
-- **Employee Salary**: Insights and queries related to employee salaries.
-- **Parks Departments**: Insights and queries related to parks departments.
-
-To view the analytical insights, navigate to the respective folders and open the `analytical_insights.md` files.
-
----
+The `sql_queries_and_analytical_insights` folder has one subfolder per table: employee demography, employee salary and parks departments. Each holds the SQL queries and an `analytical_insights.md` report on what they found.
 
 ## Media
 
-The `media` folder contains GIFs that provide a visual representation of the database tables. These images are displayed at the top of this README for quick reference. 
-
----
+The `media` folder holds the GIFs of each table shown at the top of this page.
 
 ## License
 
-This project is licensed under the terms of the MIT license. See the [LICENSE](LICENSE) file for more details. Thanks!
+MIT. See [LICENSE](LICENSE).

@@ -7,7 +7,7 @@
 ---
 
 ### **1. Overview**
-This report analyzes the **employee_salary** table, which includes employee ID, first name, last name, occupation, salary, and department ID. The goal is to provide actionable insights into salary distribution, department-wise expenditures, and employee compensation trends.
+This report looks at the **employee_salary** table (employee ID, first name, last name, occupation, salary and department ID): how pay is spread, what each department spends, and who earns what.
 
 ---
 
@@ -106,13 +106,13 @@ This report analyzes the **employee_salary** table, which includes employee ID, 
 ### **4. Recommendations**
 
 #### **4.1. Salary Disparities**
-- Address the significant salary disparities, especially for employees earning below $30,000. Consider adjusting salaries to ensure fair compensation.
+- Look at the large pay gaps, especially for the employees earning below $30,000, and adjust pay where it is unfair.
 
 #### **4.2. Department-wise Budget Allocation**
-- Review the salary expenditure for departments, especially for employees not assigned to any department (dept_id = NULL). Allocate budgets more effectively to ensure equitable distribution.
+- Review salary spending by department, especially the $958,000 for employees with no department (dept_id = NULL), and share the budget out more fairly.
 
 #### **4.3. Employee Retention**
-- Employees earning above $70,000 are likely in senior or specialized roles. Implement retention strategies to prevent turnover in these critical positions.
+- Employees earning above $70,000 are likely in senior or specialized roles. Plan how to keep them.
 
 #### **4.4. Performance Reviews**
 - Conduct performance reviews for employees earning below the average salary to identify opportunities for raises or promotions.
@@ -120,7 +120,7 @@ This report analyzes the **employee_salary** table, which includes employee ID, 
 ---
 
 ### **5. Conclusion**
-The analysis provides a comprehensive overview of the salary data in the Parks and Recreation department. Key findings include significant salary disparities, high expenditure for employees not assigned to any department, and a concentration of high earners in senior roles. These insights can inform compensation strategies, budget allocation, and employee retention initiatives.
+The main findings are large pay gaps, high spending on employees with no department, and high earners concentrated in senior roles. They can guide pay decisions, budgets and plans for keeping staff.
 
 ---
 
